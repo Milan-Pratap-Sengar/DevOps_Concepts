@@ -45,4 +45,6 @@ Note : You first need to create a branch and then after staging the files by usi
 13. git checkout b1 --> to switch to 'b1' branch
 14. git checkout master --> to switch to 'master' branch
 15. git push origin b1 --> to push changes in 'b1' branch in your github repository
-16. git fetch origin master --> it will fetch the latest updates/changes of the master branch
+16. git fetch origin master --> it will fetch the latest update/commit of the master branch
+Note : It will only fetch the lastest commit from remote repo to your local disk
+17. git pull origin master --> it will update your local disk code and make it as same as your master branch latest commit.
