@@ -44,4 +44,5 @@ when you run clone command, it will also clone .git files in the folder. So, you
 Note : You first need to create a branch and then after staging the files by using git add .  command to track the changes on the other branch
 13. git checkout b1 --> to switch to 'b1' branch
 14. git checkout master --> to switch to 'master' branch
-15. gir push origin b1 --> to push changes in 'b1' branch in your github repository
+15. git push origin b1 --> to push changes in 'b1' branch in your github repository
+16. git fetch origin master --> it will fetch the latest updates/changes of the master branch
